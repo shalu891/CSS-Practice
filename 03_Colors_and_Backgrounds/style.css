@@ -1,0 +1,54 @@
+/* 1. Named Colors */
+.named-color {
+    background-color: lightblue;
+    color: darkblue;
+    padding: 20px;
+}
+
+/* 2. HEX Colors */
+.hex-color {
+    background-color: #ffcc99;
+    color: #663300;
+    padding: 20px;
+}
+
+/* 3. RGB Colors */
+.rgb-color {
+    background-color: rgb(144, 238, 144);
+    color: rgb(0, 100, 0);
+    padding: 20px;
+}
+
+/* 4. RGBA Colors */
+.rgba-color {
+    background-color: rgba(255, 0, 0, 0.3);
+    color: black;
+    padding: 20px;
+}
+
+/* 5. Background Image */
+.background-image {
+    background-image: url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 250px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+
+/* 6. Background Properties */
+.background-box {
+    background-color: lightpink;
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
