@@ -1,0 +1,65 @@
+
+/* 1. Font Family */
+.font-family {
+    font-family: Georgia, serif;
+}
+
+/* 2. Font Size */
+.font-size {
+    font-size: 24px;
+}
+
+/* 3. Font Weight */
+.font-weight {
+    font-weight: bold;
+}
+
+/* 4. Font Style */
+.font-style {
+    font-style: italic;
+}
+
+/* 5. Text Alignment */
+.text-align {
+    text-align: center;
+}
+
+/* 6. Text Decoration */
+.text-decoration {
+    text-decoration: underline;
+}
+
+/* 7. Text Transform */
+.text-transform {
+    text-transform: uppercase;
+}
+
+/* 8. Line Height */
+.line-height {
+    line-height: 2;
+}
+
+/* 9. Letter Spacing */
+.letter-spacing {
+    letter-spacing: 5px;
+}
+
+/* 10. Word Spacing */
+.word-spacing {
+    word-spacing: 10px;
+}
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+h2 {
+    color: purple;
+}
