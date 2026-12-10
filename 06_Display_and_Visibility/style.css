@@ -1,0 +1,79 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+h2 {
+    color: purple;
+    margin-top: 30px;
+}
+
+/* 1. Block */
+.block {
+    display: block;
+    background-color: lightblue;
+    padding: 15px;
+    margin: 5px;
+}
+
+/* 2. Inline */
+.inline {
+    display: inline;
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+/* 3. Inline-Block */
+.inline-block {
+    display: inline-block;
+    background-color: lightpink;
+    width: 150px;
+    height: 80px;
+    padding: 15px;
+    margin: 5px;
+}
+
+/* 4. Display None */
+.none {
+    display: none;
+    background-color: red;
+    padding: 20px;
+}
+
+/* 5. Visibility Hidden */
+.hidden {
+    visibility: hidden;
+    background-color: orange;
+    padding: 20px;
+}
+
+/* 6. Flex */
+.flex-container {
+    display: flex;
+    gap: 10px;
+}
+
+.flex-container div {
+    background-color: lightblue;
+    padding: 25px;
+}
+
+/* 7. Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.grid-container div {
+    background-color: lightgreen;
+    padding: 25px;
+    text-align: center;
+}
